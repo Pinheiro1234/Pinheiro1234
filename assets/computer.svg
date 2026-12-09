@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="300" viewBox="0 0 520 300">
+  <style>
+    .line { transform-box: fill-box; transform-origin: left center; animation: type 6s steps(20) infinite; }
+    .l1 { animation-delay: 0s; } .l2 { animation-delay: .6s; } .l3 { animation-delay: 1.2s; }
+    .l4 { animation-delay: 1.8s; } .l5 { animation-delay: 2.4s; } .l6 { animation-delay: 3s; }
+    @keyframes type { 0% { transform: scaleX(0); opacity: 1; } 30%,85% { transform: scaleX(1); opacity: 1; } 100% { transform: scaleX(1); opacity: 0; } }
+    .cursor { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    .rocket { animation: float 3s ease-in-out infinite; }
+    @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
+    .star { animation: twinkle 2s ease-in-out infinite; }
+    @keyframes twinkle { 0%,100% { opacity: .2; } 50% { opacity: 1; } }
+    .led { animation: blink 1.5s steps(1) infinite; }
+  </style>
+  <defs>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#161b22"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#58a6ff"/><stop offset="1" stop-color="#bc8cff"/>
+    </linearGradient>
+  </defs>
+
+  <circle class="star" cx="40" cy="40" r="2" fill="#58a6ff"/>
+  <circle class="star" cx="470" cy="60" r="2" fill="#bc8cff" style="animation-delay:.7s"/>
+  <circle class="star" cx="500" cy="180" r="1.5" fill="#58a6ff" style="animation-delay:1.2s"/>
+  <circle class="star" cx="25" cy="170" r="1.5" fill="#bc8cff" style="animation-delay:.3s"/>
+
+  <!-- monitor -->
+  <rect x="90" y="30" width="340" height="205" rx="14" fill="#21262d" stroke="url(#glow)" stroke-width="3"/>
+  <rect x="102" y="42" width="316" height="181" rx="6" fill="url(#screen)"/>
+  <!-- window dots -->
+  <circle cx="116" cy="56" r="4" fill="#ff5f56"/><circle cx="130" cy="56" r="4" fill="#ffbd2e"/><circle cx="144" cy="56" r="4" fill="#27c93f"/>
+  <text x="300" y="60" font-family="monospace" font-size="10" fill="#8b949e" text-anchor="middle">dev.pas  |  Program.cs</text>
+
+  <!-- code lines -->
+  <rect class="line l1" x="120" y="82"  width="120" height="8" rx="4" fill="#ff7b72"/>
+  <rect class="line l2" x="140" y="102" width="180" height="8" rx="4" fill="#58a6ff"/>
+  <rect class="line l3" x="140" y="122" width="140" height="8" rx="4" fill="#d2a8ff"/>
+  <rect class="line l4" x="160" y="142" width="200" height="8" rx="4" fill="#7ee787"/>
+  <rect class="line l5" x="140" y="162" width="100" height="8" rx="4" fill="#ffa657"/>
+  <rect class="line l6" x="120" y="182" width="60"  height="8" rx="4" fill="#ff7b72"/>
+  <rect class="cursor" x="190" y="180" width="8" height="12" fill="#58a6ff"/>
+
+  <!-- stand -->
+  <rect x="235" y="235" width="50" height="22" fill="#21262d"/>
+  <rect x="195" y="257" width="130" height="10" rx="5" fill="#30363d"/>
+  <circle class="led" cx="260" cy="229" r="2.5" fill="#27c93f"/>
+
+  <!-- rocket -->
+  <g class="rocket">
+    <text x="440" y="120" font-size="44">🚀</text>
+  </g>
+  <g class="rocket" style="animation-delay:1s">
+    <text x="30" y="110" font-size="30">🚀</text>
+  </g>
+</svg>
