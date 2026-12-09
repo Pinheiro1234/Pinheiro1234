@@ -5,7 +5,7 @@
 
 <!-- Texto digitando -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=600&lines=🚀+Mais+de+8+anos+em+T.I.;🎧+Comecei+no+suporte%2C+hoje+sou+dev;💻+Delphi+%7C+C%23+%7C+Oracle;🌐+HTML+%7C+CSS+%7C+JavaScript;⚡+Transformando+problemas+em+soluções" alt="Typing SVG" />
+  <img src="./assets/typing.svg" width="640" alt="Matheus Henrique - Desenvolvedor" />
 </p>
 
 <p align="center">
@@ -71,11 +71,6 @@ Comecei como **suporte técnico**, onde aprendi na prática como a tecnologia im
 ---
 
 ## 📊 Estatísticas do GitHub
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Pinheiro1234&show_icons=true&theme=tokyonight&hide_border=true" alt="Estatísticas" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pinheiro1234&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens" />
-</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Pinheiro1234&theme=tokyonight&hide_border=true" alt="Streak" />
