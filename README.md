@@ -5,7 +5,7 @@
 
 <!-- Texto digitando -->
 <p align="center">
-  <img src="./assets/typing.svg" width="640" alt="Matheus Henrique - Desenvolvedor" />
+  <img src="./assets/typing.svg" width="720" alt="Matheus Henrique - Desenvolvedor" />
 </p>
 
 <p align="center">
